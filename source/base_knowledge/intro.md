@@ -24,6 +24,7 @@
 | [web](web/intro.md)                 | いま作っている途中に学んだことがまとめられている                           |
 | [programming](programming/intro.md) | プログラミング言語について僕が知ったこと、学んだことが記載されていきます。 |
 | [archlinux](arch_linux/intro.md)    | archlinuxについて学んだことや直面したことが記載されていきます。            |
+| [dockerの基本](docker/intro.md)     | dockerの基本からの知識がまとめられます。                                   |
 
 ```{toctree}
 :maxdepth: 1
@@ -38,6 +39,7 @@ web/intro
 programming/intro
 arch_linux/intro
 debug/intro
+docker/intro
 
 
 ```
